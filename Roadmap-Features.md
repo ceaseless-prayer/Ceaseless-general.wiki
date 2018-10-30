@@ -1,4 +1,11 @@
-As we have quite a few open issues containing possible feature requests I would suggest to first write feature requests on this page - and then if we plan to put them into practice add them as a note to the [project plan](https://github.com/orgs/ceaseless-prayer/projects/1).
+This page is intended as alternative for the issues in the different repos (at the moment we have quite a few open issues containing feature requests and it can be difficult to overview them).
+Once a suggestion is approved by the team we can add it as a note to the [project plan](https://github.com/orgs/ceaseless-prayer/projects/1).
+
 I would like to reduce the number of open issues as otherwise it may be hard to have an overview about all of them.
 
- 
+Possible features/enhancements:
+* Add possibility to send messages directly from the app which then also contain information about the app version, the operating system etc. - a possible software for this would be [doorbell.io](https://doorbell.io/pricing), see their free plan on the pricing page
+
+Internal features:
+* Static code analysis:  [https://fbinfer.com/](https://fbinfer.com/) or [StaCoAn](https://github.com/vincentcox/StaCoAn)
+* Security App analysis: [Mobile Security Framework](https://github.com/MobSF/Mobile-Security-Framework-MobSF) or Appknox, Kiuwan, codified Security and others
