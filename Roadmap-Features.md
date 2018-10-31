@@ -5,6 +5,7 @@ I would like to reduce the number of open issues as otherwise it may be hard to 
 
 Possible features/enhancements:
 * Add possibility to send messages directly from the app which then also contain information about the app version, the operating system etc. - a possible software for this would be [doorbell.io](https://doorbell.io/pricing), see their free plan on the pricing page or instabug
+* Opt-out analytics and/or crashreports on initial app startup and via the settings
 
 Internal features:
 * Run Android lint and XCode static analyze Clang (or OCLint) to detect problems, perhaps already done in the past?
