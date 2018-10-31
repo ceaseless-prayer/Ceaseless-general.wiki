@@ -7,6 +7,8 @@ Possible features/enhancements:
 * Add possibility to send messages directly from the app which then also contain information about the app version, the operating system etc. - a possible software for this would be [doorbell.io](https://doorbell.io/pricing), see their free plan on the pricing page or instabug
 
 Internal features:
+* Run Android lint and XCode static analyze Clang (or OCLint) to detect problems, perhaps already done in the past?
+* Detect unused strings to avoid unnecessary translations wih android lint and ijoshsmith`s abandoned strings tool 
 * Static code analysis:  [https://fbinfer.com/](https://fbinfer.com/) or [StaCoAn](https://github.com/vincentcox/StaCoAn)
 * Security App analysis: [Mobile Security Framework](https://github.com/MobSF/Mobile-Security-Framework-MobSF) or Appknox, Kiuwan, codified Security and others
 * Just a thought: include fastlane or hockeyapp(seems to be discontinued and replaced by Microsoft AppCenter)
